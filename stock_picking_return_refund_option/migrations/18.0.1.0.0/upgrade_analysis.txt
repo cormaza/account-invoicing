@@ -1,0 +1,4 @@
+---Models in module 'stock_picking_return_refund_option'---
+---Fields in module 'stock_picking_return_refund_option'---
+---XML records in module 'stock_picking_return_refund_option'---
+---nothing has changed in this module--

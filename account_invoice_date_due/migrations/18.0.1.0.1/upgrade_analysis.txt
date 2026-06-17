@@ -1,0 +1,4 @@
+---Models in module 'account_invoice_date_due'---
+---Fields in module 'account_invoice_date_due'---
+---XML records in module 'account_invoice_date_due'---
+---nothing has changed in this module--
